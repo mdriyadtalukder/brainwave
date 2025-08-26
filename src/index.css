@@ -1,0 +1,214 @@
+@import "tailwindcss";
+
+@theme {
+  /* Primary colors */
+  --color-1: #ac6aff;
+  --color-2: #ffc876;
+  --color-3: #ff776f;
+  --color-4: #7adb78;
+  --color-5: #858dff;
+  --color-6: #ff98e2;
+
+  /* Stroke */
+  --stroke-1: #26242c;
+
+  /* Neutral colors */
+  --n-1: #ffffff;
+  --n-2: #cac6dd;
+  --n-3: #ada8c3;
+  --n-4: #757185;
+  --n-5: #3f3a52;
+  --n-6: #252134;
+  --n-7: #15131d;
+  --n-8: #0e0c15;
+  --n-9: #474060;
+  --n-10: #43435c;
+  --n-11: #1b1b2e;
+  --n-12: #2e2a41;
+  --n-13: #6c7275;
+
+  /* Fonts */
+  --font-sans: var(--font-sora);
+  --font-code: var(--font-code);
+  --font-grotesk: var(--font-grotesk);
+
+  /* Letter spacing */
+  --tracking-tagline: 0.15em;
+
+  /* Spacing */
+  --spacing-0-25: 0.0625rem;
+  --spacing-7-5: 1.875rem;
+  --spacing-15: 3.75rem;
+
+  /* Opacity */
+  --opacity-15: 0.15;
+
+  /* Transition */
+  --transition-duration: 200ms;
+  --transition-timing: linear;
+
+  /* Z-index */
+  --z-1: 1;
+  --z-2: 2;
+  --z-3: 3;
+  --z-4: 4;
+  --z-5: 5;
+
+  /* Border width */
+  --border-width: 0.0625rem;
+
+  /* Background gradients */
+  --bg-radial-gradient: radial-gradient(var(--tw-gradient-stops));
+  --bg-conic-gradient: conic-gradient(
+    from 225deg,
+    #ffc876,
+    #79fff7,
+    #9f53ff,
+    #ff98e2,
+    #ffc876
+  );
+}
+
+/* ---------------- Components ---------------- */
+.container {
+  max-width: 77.5rem;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1.25rem;
+  padding-right: 1.25rem;
+}
+
+.h1 {
+  font-weight: 600;
+  font-size: 2.5rem;
+  line-height: 3.25rem;
+}
+
+.h2 {
+  font-size: 1.75rem;
+  line-height: 2.5rem;
+}
+
+.h3 {
+  font-size: 2rem;
+  line-height: normal;
+}
+
+.h4 {
+  font-size: 2rem;
+  line-height: normal;
+}
+
+.h5 {
+  font-size: 1.5rem; /* text-2xl */
+  line-height: normal;
+}
+
+.h6 {
+  font-weight: 600;
+  font-size: 1.125rem; /* text-lg */
+  line-height: 2rem; /* leading-8 */
+}
+
+.body-1 {
+  font-size: 0.875rem;
+  line-height: 1.5rem;
+}
+
+.body-2 {
+  font-weight: 300;
+  font-size: 0.875rem;
+  line-height: 1.5rem;
+}
+
+.caption {
+  font-size: 0.875rem;
+}
+
+.tagline {
+  font-family: var(--font-grotesk);
+  font-weight: 300;
+  font-size: 0.75rem;
+  letter-spacing: var(--tracking-tagline);
+  text-transform: uppercase;
+}
+
+.quote {
+  font-family: var(--font-code);
+  font-size: 1.125rem;
+  line-height: normal;
+}
+
+.button {
+  font-family: var(--font-code);
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* ---------------- Utilities ---------------- */
+.tap-highlight-color {
+  -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+}
+
+/* ---------------- Base ---------------- */
+body {
+  font-family: var(--font-sans);
+  background-color: var(--n-8); /* replace with actual color if needed */
+  color: var(--n-1); /* replace with actual color if needed */
+  font-size: 1rem; /* text-base */
+}
+
+/* ---------------- Rotations ---------------- */
+/* Positive rotations */
+.rotate-45 {
+  transform: rotate(45deg);
+}
+.rotate-90 {
+  transform: rotate(90deg);
+}
+.rotate-135 {
+  transform: rotate(135deg);
+}
+.rotate-180 {
+  transform: rotate(180deg);
+}
+.rotate-225 {
+  transform: rotate(225deg);
+}
+.rotate-270 {
+  transform: rotate(270deg);
+}
+.rotate-315 {
+  transform: rotate(315deg);
+}
+.rotate-360 {
+  transform: rotate(360deg);
+}
+
+/* Negative rotations */
+.-rotate-45 {
+  transform: rotate(-45deg);
+}
+.-rotate-90 {
+  transform: rotate(-90deg);
+}
+.-rotate-135 {
+  transform: rotate(-135deg);
+}
+.-rotate-180 {
+  transform: rotate(-180deg);
+}
+.-rotate-225 {
+  transform: rotate(-225deg);
+}
+.-rotate-270 {
+  transform: rotate(-270deg);
+}
+.-rotate-315 {
+  transform: rotate(-315deg);
+}
+.-rotate-360 {
+  transform: rotate(-360deg);
+}
